@@ -50,8 +50,7 @@ La solución está estructurada bajo el patrón de separación de responsabilida
 
 1. Clonar el repositorio:
    ```bash
-   git clone [https://github.com/DiegoMichelz/TPC-E-commerce-grupo-i.git](https://github.com/DiegoMichelz/TPC-E-commerce-grupo-i.git)
-
+   git clone https://github.com/DiegoMichelz/TPC-E-commerce-grupo-i.git
 ## 📸 Capturas de Pantalla
 
 | Vista 1 | Vista 2 |
