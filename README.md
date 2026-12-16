@@ -51,3 +51,17 @@ La solución está estructurada bajo el patrón de separación de responsabilida
 1. Clonar el repositorio:
    ```bash
    git clone [https://github.com/DiegoMichelz/TPC-E-commerce-grupo-i.git](https://github.com/DiegoMichelz/TPC-E-commerce-grupo-i.git)
+
+## 📸 Capturas de Pantalla
+
+| Vista 1 | Vista 2 |
+| :---: | :---: |
+| ![Captura 1](E%20COMMERCE/Captura%20de%20pantalla%202026-12-15%20225333.png) | ![Captura 2](E%20COMMERCE/Captura%20de%20pantalla%202026-12-15%20225414.png) |
+
+| Vista 3 | Vista 4 |
+| :---: | :---: |
+| ![Captura 3](E%20COMMERCE/Captura%20de%20pantalla%202026-12-15%20225448.png) | ![Captura 4](E%20COMMERCE/Captura%20de%20pantalla%202026-12-15%20225508.png) |
+
+| Vista 5 | Vista 6 |
+| :---: | :---: |
+| ![Captura 5](E%20COMMERCE/Captura%20de%20pantalla%202026-12-15%20225543.png) | ![Captura 6](E%20COMMERCE/Captura%20de%20pantalla%202026-12-15%20225606.png) |
